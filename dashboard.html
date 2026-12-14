@@ -134,6 +134,7 @@ body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;mi
 #perf-modal.open{display:flex;}
 #perf-modal-box{background:#fff;border-radius:16px;padding:20px;width:100%;max-width:1400px;box-shadow:0 20px 60px rgba(0,0,0,.3);margin:auto;}
 #perf-modal-content table{width:100%;font-size:11px;}
+#perf-modal-content tbody td,#perf-modal-content thead th{font-size:13px!important;padding:8px 10px!important;white-space:nowrap!important;}
 #perf-modal-content thead th{text-align:center !important;background:var(--bg) !important;position:static !important;}
 #perf-modal-content thead th:first-child{text-align:left !important;}
 #perf-modal-content tbody td{text-align:center !important;}
@@ -159,6 +160,7 @@ body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;mi
 #dash-login-box .dl-err-msg.show{opacity:1}
 /* modo restrito — esconde elementos */
 body.modo-restrito .hide-restrito{display:none!important}
+body:not(.mostra-gex) .col-gex{display:none!important}
 /* Modal alterar senha */
 #modal-alterar-senha{display:none;position:fixed;inset:0;background:rgba(10,20,30,.6);z-index:3000;align-items:center;justify-content:center;padding:20px;}
 #modal-alterar-senha.open{display:flex;}
@@ -379,7 +381,7 @@ body.modo-restrito .hide-restrito{display:none!important}
           <tr>
             <th rowspan="2" style="text-align:left;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.04em;padding:6px 10px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap;position:sticky;left:0;z-index:4;border-right:2px solid var(--bd)">Vendedor</th>
             <th colspan="3" style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap">Museu</th>
-            <th colspan="3" style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito">GEX</th>
+            <th colspan="3" style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito col-gex">GEX</th>
             <th colspan="3" style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito">MAR</th>
             <th colspan="3" style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito">AQUA</th>
           </tr>
@@ -387,9 +389,9 @@ body.modo-restrito .hide-restrito{display:none!important}
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap">Ing.</th>
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap">Valor</th>
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap">TM</th>
-            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito">Ing.</th>
-            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito">Valor</th>
-            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito">TM</th>
+            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito col-gex">Ing.</th>
+            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito col-gex">Valor</th>
+            <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito col-gex">TM</th>
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);border-left:1px solid var(--bd);white-space:nowrap" class="hide-restrito">Ing.</th>
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito">Valor</th>
             <th style="text-align:center;font-size:9px;font-weight:600;color:var(--mu);text-transform:uppercase;padding:5px 8px;background:var(--bg);border-bottom:2px solid var(--bd);white-space:nowrap" class="hide-restrito">TM</th>
@@ -415,7 +417,12 @@ body.modo-restrito .hide-restrito{display:none!important}
     </table></div>
   </div>
   <div class="card">
-    <div class="sec-title">Ranking de Vendas</div>
+    <div class="sec-title" style="display:flex;align-items:center;justify-content:space-between">
+      Ranking de Vendas
+      <button onclick="abrirRankModal()" title="Ver em tela cheia / imprimir" style="background:none;border:none;cursor:pointer;color:var(--mu2);padding:4px;border-radius:6px;transition:all .15s;" onmouseover="this.style.background='var(--gl)'" onmouseout="this.style.background='none'">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      </button>
+    </div>
     <div id="rank-scroll-wrap" style="max-height:200px;overflow-y:auto;overflow-x:hidden"><table class="tbl" style="width:100%;table-layout:fixed">
       <colgroup><col style="width:28px"><col><col style="width:38px"><col style="width:72px"><col style="width:60px"><col style="width:42px"></colgroup>
       <thead style="position:sticky;top:0;z-index:2">
@@ -530,9 +537,11 @@ function ativarModoRestrito() {
   document.querySelectorAll('.flt-sep').forEach(s => s.style.display = 'none');
 }
 
-function abrirPerfModal() {
-  // Clonar a tabela da Performance para o modal
-  const origem = document.getElementById('tbl-conv-atr-body');
+function abrirRankModal(){ abrirPerfModal('tbl-rank-body','Ranking de Vendas'); }
+function abrirPerfModal(bodyId, titulo) {
+  // Clonar a tabela (Performance ou Ranking) para o modal
+  document.getElementById('perf-modal-title').textContent = titulo || 'Performance por Vendedor';
+  const origem = document.getElementById(bodyId || 'tbl-conv-atr-body');
   if (!origem) return;
   const tblOrigem = origem.closest('table');
   if (!tblOrigem) return;
@@ -547,6 +556,9 @@ function abrirPerfModal() {
   });
   clone.style.width = '100%';
   clone.style.fontSize = '12px';
+  clone.style.tableLayout = 'auto';
+  clone.removeAttribute('id');
+  clone.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
   conteudo.appendChild(clone);
   document.getElementById('perf-modal').classList.add('open');
   document.body.style.overflow = 'hidden';
@@ -920,6 +932,8 @@ function filtrar(recs,de,ate,vend,canal,cat,atr,tipo){
 }
 
 function aplicar(){
+  // GEX fica oculto, só aparece quando o filtro Tipo = GEX
+  document.body.classList.toggle('mostra-gex', (document.getElementById('f-tipo')||{}).value==='gex');
   const modoRestrito = document.body.classList.contains('modo-restrito');
   let de, ate;
 
@@ -1335,6 +1349,7 @@ function renderVisitacaoPorAtracao(at, a1) {
   tb.innerHTML='';
   linhas.forEach(l => {
     const tr=document.createElement('tr');
+    if(l.label==='GEX') tr.className='col-gex';
     tr.innerHTML=`<td style="font-weight:600">${l.label}</td><td class="r">${fmtN(l.at)||'—'}</td><td class="r">${l.a1?fmtN(l.a1):'—'}</td><td class="r">${ly(l.at,l.a1)}</td><td class="r">${l.percAqua}</td>`;
     tb.appendChild(tr);
   });
@@ -1411,7 +1426,7 @@ function renderConvAtracao(at, a1) {
     const tr = document.createElement('tr');
     tr.innerHTML = `<td style="${tdVend}">${v}</td>`
       + cel('museu',totValMuseu,true)(d, totalVend)
-      + (modoRestrito ? '' : cel('gex', totValGex, true)(d, totalVend))
+      + (modoRestrito ? '' : cel('gex', totValGex, true)(d, totalVend).replace(/<td /g,'<td class="col-gex" '))
       + (modoRestrito ? '' : cel('mar', totValMar, true)(d, totalVend))
       + celAqua(d, totalVend);
     tb.appendChild(tr);
@@ -1425,7 +1440,7 @@ function renderConvAtracao(at, a1) {
     `<td style="${tdBL};font-weight:700;${bt}">${fmtN(totQAqua)}</td><td style="${tdR};color:var(--g);font-weight:700;${bt}">${fmt(totValAqua)}</td><td style="${tdR};${bt}">${totQAqua>0?fmt(totValAqua/totQAqua):'—'}</td>`;
   tTr.innerHTML = `<td style="${tdVend};font-weight:700;${bt}">Total</td>`
     +`<td style="${tdBL};font-weight:700;${bt}">${fmtN(totQMuseu)}</td><td style="${tdR};color:var(--g);font-weight:700;${bt}">${fmt(totValMuseu)}</td><td style="${tdR};${bt}">${totQMuseu>0?fmt(totValMuseu/totQMuseu):'—'}</td>`
-    +(modoRestrito ? '' : `<td style="${tdBL};font-weight:700;${bt}">${fmtN(totQGex)}</td><td style="${tdR};color:var(--g);font-weight:700;${bt}">${fmt(totValGex)}</td><td style="${tdR};${bt}">${totQGex>0?fmt(totValGex/totQGex):'—'}</td>`)
+    +(modoRestrito ? '' : `<td class="col-gex" style="${tdBL};font-weight:700;${bt}">${fmtN(totQGex)}</td><td class="col-gex" style="${tdR};color:var(--g);font-weight:700;${bt}">${fmt(totValGex)}</td><td class="col-gex" style="${tdR};${bt}">${totQGex>0?fmt(totValGex/totQGex):'—'}</td>`)
     +(modoRestrito ? '' : `<td style="${tdBL};font-weight:700;${bt}">${fmtN(totQMar)}</td><td style="${tdR};color:var(--g);font-weight:700;${bt}">${fmt(totValMar)}</td><td style="${tdR};${bt}">${totQMar>0?fmt(totValMar/totQMar):'—'}</td>`)
     + aquaTotCels;
   tb.appendChild(tTr);
@@ -1577,6 +1592,7 @@ function renderPaxConv(at, a1, atFiltrado, a1Filtrado) {
       ? `<div style="color:var(--mu2);font-size:9px;margin-top:2px">A-1: ${l.convA1} ${vTag}</div>`
       : '';
     const tr = document.createElement('tr');
+    if(l.label.indexOf('GEX')===0) tr.className='col-gex';
     tr.innerHTML = `
       <td><div style="font-weight:600">${l.label}</div></td>
       <td class="r" style="font-weight:500">${l.pax}</td>
@@ -1638,7 +1654,7 @@ carregar();
 <div id="perf-modal" onclick="if(event.target===this)fecharPerfModal()">
   <div id="perf-modal-box">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-      <div style="font-size:15px;font-weight:600;color:var(--text)">Performance por Vendedor</div>
+      <div id="perf-modal-title" style="font-size:15px;font-weight:600;color:var(--text)">Performance por Vendedor</div>
       <div style="display:flex;gap:8px">
         <button onclick="window.print()" title="Imprimir / Print Screen" style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--g);background:var(--gl);border:1.5px solid var(--g);border-radius:20px;padding:6px 14px;cursor:pointer;">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
