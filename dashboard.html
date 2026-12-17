@@ -557,6 +557,14 @@ function abrirPerfModal(bodyId, titulo) {
   clone.style.width = '100%';
   clone.style.fontSize = '12px';
   clone.style.tableLayout = 'auto';
+  if (bodyId === 'tbl-rank-body') {
+    // Ranking: tabela compacta e centralizada (menos espaço antes/depois dos nomes)
+    clone.querySelectorAll('colgroup').forEach(c => c.remove());
+    clone.style.width = 'auto';
+    clone.style.margin = '0 auto';
+    clone.style.minWidth = '520px';
+    clone.querySelectorAll('tbody td:nth-child(2), thead th:nth-child(2)').forEach(c => { c.style.textAlign = 'left'; c.style.paddingRight = '24px'; });
+  }
   clone.removeAttribute('id');
   clone.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
   conteudo.appendChild(clone);
